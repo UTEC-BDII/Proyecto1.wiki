@@ -19,7 +19,7 @@ El static hash guarda los registros en buckets, estos buckets estarán en un ín
 En esta implementación del sequential file se trabaja solo con un archivo. Ósea, no usamos un archivo auxiliar. Las operaciones implementadas en el static hash son las siguientes:
 * **Inserción:** Para insertar un registro .
 * **Eliminación:** Para eliminar un registro .
-* **Búsqueda:** Para buscar un registro se usa un binary search, aprovechando que el archivo esta ordenado fisicamente. 
+* **Búsqueda:** Para buscar un registro se usa un binary search, aprovechando que el archivo esta ordenado físicamente. 
 
 ## Resultados Experimentales
 - Cuadro y/o gráfico comparativo de
