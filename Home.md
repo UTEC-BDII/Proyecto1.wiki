@@ -16,10 +16,12 @@ El static hash guarda los registros en buckets, estos buckets estarán en un ín
 * **Búsqueda:** Para buscar un registro se necesita su llave. Pues, con su llave se halla el bucket donde esta ubicado. Ya en el bucket, lo recorremos todo buscando nuestro registro. Si no lo encontramos y hay buckets desbordados, vamos a esos buckets y seguimos buscando.
 
 ### Sequential file
-En esta implementación del sequential file se trabaja solo con un archivo. Ósea, no usamos un archivo auxiliar. Las operaciones implementadas en el static hash son las siguientes:
+Nuestr implementación del sequential file maneja dos archivos, uno principal de data y otro binario donde se ejecutan las operaciones. No usamos un archivo auxiliar para manejar nuevos registros, pues los insertamos al final del archivo donde van los registros validos. Para hacer esto y seguir cumpliendo las propiedades del sequential file, se guarda el numero de registros validos y auxiliares para ejecutar las operaciones del sequential como el binary search solo con los registros validos. Además, los registros validos están ordenados físicamente mientras los auxiliares no necesariamente.
+Asimismo, nuestro sequential file maneja solo archivos de longitud fija debido a que usa binary search para la mayoría de sus métodos. Adicionalmente, puede trabajar con cualquier clase de record debido al uso de templates T, siendo el tipo de dato de la llave, y Record, siendo la clase del registro. Los registros deberían tener al menos 2 atributos llamados llave (identificador del registro) y next (posición del siguiente registro), siendo este ultimo de tipo long. Para el sequential file sí se implemento la búsqueda por rango, además de la búsqueda puntual. Para ambas se usara el binary search. Las operaciones implementadas en el Sequential hash son las siguientes:
 * **Inserción:** Para insertar un registro .
 * **Eliminación:** Para eliminar un registro .
-* **Búsqueda:** Para buscar un registro se usa un binary search, aprovechando que el archivo esta ordenado físicamente. 
+* **Búsqueda puntual:** Para buscar un registro por su llave (key), leemos el archivo binario y aplicamos binary search para hallar la posición del registro. Si el registro no es encontrado, lo leemos y mientras el siguiente registro este entre los auxiliares, se sigue buscando la llave. Por otro lado, si sí hallamos la posición del registro, leemos esa posición y retornamos el registro.
+* **Búsqueda por rango:** se usa un binary search, aprovechando que el archivo esta ordenado físicamente. 
 
 ## Resultados Experimentales
 - Cuadro y/o gráfico comparativo de
