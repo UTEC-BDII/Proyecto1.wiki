@@ -1,1 +1,1 @@
-Se puede observar la funcionalidad del aplicativo a través del siguiente videos:
+Se puede observar la funcionalidad del aplicativo a través del siguiente video:
