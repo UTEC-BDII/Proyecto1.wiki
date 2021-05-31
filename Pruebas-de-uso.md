@@ -1,4 +1,3 @@
-## Pruebas de uso
 - Presentar las pruebas de uso de la
 aplicación.
 - Muestre la funcionalidad del aplicativo
