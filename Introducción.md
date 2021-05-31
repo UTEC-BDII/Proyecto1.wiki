@@ -1,6 +1,8 @@
-El objetivo del proyecto es organizar dos data sets usando las técnicas de static hash y sequential file, así como entender y aplicar los algoritmos de almacenamiento de archivos físicos en estas. Para ello, vamos a hacer uso de dos data sets para cada técnica de organización. Los data sets fueron recuperados de la página [Kaggle](https://www.kaggle.com/datasets).
+El objetivo del proyecto es organizar dos data sets usando las técnicas de static hash y sequential file, así como entender y aplicar los algoritmos de almacenamiento de archivos físicos en estas. Para ello, vamos a hacer uso de dos datasets para cada técnica de organización. 
 
 ## Datasets usados
+Los datasets usados fueron recuperados de la página [Kaggle](https://www.kaggle.com/datasets). El único criterio tomado en cuenta para la selección de estos datasets fue que los registros pudieran ser representados como registros de longitud fija ya que al implementar la técnica del Sequential File se deben hacer búsquedas binarias, las cuales no son posibles en regsitros de longitud variable.
+
 ### Market Basket Analysis Data
 El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori). Contiene información sobre la adquisición y venta de ciertos productos a través de su presencia en las canastas de mercado registradas en un archivo csv. Fue subido para análisis de reglas de asociación y cuenta con 999 registros, cada uno con 17 campos (columnas) que representan lo siguiente:
 
