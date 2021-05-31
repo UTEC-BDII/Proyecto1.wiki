@@ -25,15 +25,13 @@ El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data]
 ## World Population by Year
 El segundo dataset con el que se trabajó fue el de [World Population by Year](https://www.kaggle.com/sansuthi/world-population-by-year). Contiene información sobre la población mundial, y algunas otras métricas, en un año específico recuperadas de la página [Worldmeter](https://www.worldometers.info/) y registradas en un archivo csv. Trabaja con los años desde 1951 hasta 2020 y cuenta con 70 registros, cada uno con 7 campos (columnas) que representan lo siguiente:
 
-<ul>
-<li>Year: Año para el que se realiza el análisis. Es un valor entero. Este campo fue tomado como key en la construcción del registro.</li>
-<li>Population: Población mundial. Es un valor entero.</li>
-<li>ChangePerc: Cambio anual en porcentaje. Es un valor decimal.</li>
-<li>NetChange: Cambio total anual. Es un valor entero.</li>
-<li>Density: Densidad en P/Km². Es un valor entero.</li>
-<li>Urban: Población urbana. Es un valor entero.</li>
-<li>UrbanPerc: Población urbana en porcentaje. Es un valor entero.</li>
-</ul>
+* **Year:** Año para el que se realiza el análisis. Es un valor entero. Este campo fue tomado como key en la construcción del registro.
+* **Population:** Población mundial. Es un valor entero.
+* **ChangePerc:** Cambio anual en porcentaje. Es un valor decimal.
+* **NetChange:** Cambio total anual. Es un valor entero.
+* **Density:** Densidad en P/Km². Es un valor entero.
+* **Urban:** Población urbana. Es un valor entero.
+* **UrbanPerc:** Población urbana en porcentaje. Es un valor entero.
 
 ## Resultados esperados
 Al finalizar el análisis, se espera obtener un programa que permita al usuario acceder a estos dos datasets con cualquiera de las dos técnicas de organización de archivos y realizar sobre estos cualquiera de las operaciones básicas implementadas, las cuales son inserción, eliminación, búsqueda y búsqueda por rango.
