@@ -7,11 +7,12 @@ El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data]
 <li>a</li>
 </ul>
 
-## Market Basket Analysis Data
-El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori).
+## World Population by Year
+El segundo dataset con el que se trabajó fue el de [World Population by Year](https://www.kaggle.com/sansuthi/world-population-by-year).
 
 <ul>
 <li>a</li>
 </ul>
 
-Los resultados que se espera obtener son los siguientes.
+## Resultados esperados
+
