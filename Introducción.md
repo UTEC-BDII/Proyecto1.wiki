@@ -37,4 +37,4 @@ El segundo dataset con el que se trabajó fue el de [World Population by Year](h
 </ul>
 
 ## Resultados esperados
-
+Al finalizar el análisis, se espera obtener un programa que permita al usuario acceder a estos dos datasets con cualquiera de las dos técnicas de organización de archivos y realizar sobre estos cualquiera de las operaciones básicas implementadas, las cuales son inserción, eliminación, búsqueda y búsqueda por rango.
