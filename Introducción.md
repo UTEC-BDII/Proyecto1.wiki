@@ -5,24 +5,22 @@ El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data]
 
 
 * **ID:** Identificador de cada canasta. Es un valor entero. Este campo fue tomado como key en la construcción del registro.
-<ul>
-<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
-<li>Bread: Da información sobre las ventas de pan. Es un valor booleano.</li>
-<li>Butter: Da información sobre las ventas de mantequilla. Es un valor booleano.</li>
-<li>Cheese: Da información sobre las ventas de queso. Es un valor booleano.</li>
-<li>Corn: Da información sobre las ventas de maíz. Es un valor booleano.</li>
-<li>Dill: Da información sobre las ventas de eneldo. Es un valor booleano.</li>
-<li>Eggs: Da información sobre las ventas de huevos. Es un valor booleano.</li>
-<li>Ice cream: Da información sobre las ventas de helado. Es un valor booleano.</li>
-<li>Kidney Beans: Da información sobre las ventas de frijoles. Es un valor booleano.</li>
-<li>Milk: Da información sobre las ventas de leche. Es un valor booleano.</li>
-<li>Nutmeg: Da información sobre las ventas de nuez moscada. Es un valor booleano.</li>
-<li>Onion: Da información sobre las ventas de cebollas. Es un valor booleano.</li>
-<li>Sugar: Da información sobre las ventas de azúcar. Es un valor booleano.</li>
-<li>Unicorn: Da información sobre las ventas de unicornio. Es un valor booleano.</li>
-<li>Yogurt: Da información sobre las ventas de yogur. Es un valor booleano.</li>
-<li>Chocolate: Da información sobre las ventas de chocolate. Es un valor booleano.</li>
-</ul>
+* **Apple:** Da información sobre las ventas de manzanas. Es un valor booleano.
+* **Bread:** Da información sobre las ventas de pan. Es un valor booleano.
+* **Butter:** Da información sobre las ventas de mantequilla. Es un valor booleano.
+* **Cheese:** Da información sobre las ventas de queso. Es un valor booleano.
+* **Corn:** Da información sobre las ventas de maíz. Es un valor booleano.
+* **Dill:** Da información sobre las ventas de eneldo. Es un valor booleano.
+* **Eggs:** Da información sobre las ventas de huevos. Es un valor booleano.
+* **Ice cream:** Da información sobre las ventas de helado. Es un valor booleano.
+* **Kidney Beans:** Da información sobre las ventas de frijoles. Es un valor booleano.
+* **Milk:** Da información sobre las ventas de leche. Es un valor booleano.
+* **Nutmeg:** Da información sobre las ventas de nuez moscada. Es un valor booleano.
+* **Onion:** Da información sobre las ventas de cebollas. Es un valor booleano.
+* **Sugar:** Da información sobre las ventas de azúcar. Es un valor booleano.
+* **Unicorn:** Da información sobre las ventas de unicornio. Es un valor booleano.
+* **Yogurt:** Da información sobre las ventas de yogur. Es un valor booleano.
+* **Chocolate:** Da información sobre las ventas de chocolate. Es un valor booleano.
 
 ## World Population by Year
 El segundo dataset con el que se trabajó fue el de [World Population by Year](https://www.kaggle.com/sansuthi/world-population-by-year). Contiene información sobre la población mundial, y algunas otras métricas, en un año específico recuperadas de la página [Worldmeter](https://www.worldometers.info/) y registradas en un archivo csv. Trabaja con los años desde 1951 hasta 2020 y cuenta con 70 registros, cada uno con 7 campos (columnas) que representan lo siguiente:
