@@ -4,7 +4,7 @@ El objetivo del proyecto es organizar dos data sets usando las técnicas de stat
 El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori). Contiene información sobre la adquisición y venta de ciertos productos a través de su presencia en las canastas de mercado registradas en un archivo csv. Cuenta con 999 registros, cada uno con 17 atributos (columnas) que representan lo siguiente:
 
 <ul>
-<li>**ID (Integer):**</li>
+<li>__ID (Integer):__</li>
 </ul>
 
 ## World Population by Year
