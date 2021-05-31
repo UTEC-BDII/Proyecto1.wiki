@@ -3,8 +3,9 @@ El objetivo del proyecto es organizar dos data sets usando las técnicas de stat
 ## Market Basket Analysis Data
 El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori). Contiene información sobre la adquisición y venta de ciertos productos a través de su presencia en las canastas de mercado registradas en un archivo csv. Fue subido para análisis de reglas de asociación y cuenta con 999 registros, cada uno con 17 campos (columnas) que representan lo siguiente:
 
+
+* **ID:** Identificador de cada canasta. Es un valor entero. Este campo fue tomado como key en la construcción del registro.
 <ul>
-<li> **ID:** Identificador de cada canasta. Es un valor entero. Este campo fue tomado como key en la construcción del registro.</li>
 <li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
 <li>Bread: Da información sobre las ventas de pan. Es un valor booleano.</li>
 <li>Butter: Da información sobre las ventas de mantequilla. Es un valor booleano.</li>
