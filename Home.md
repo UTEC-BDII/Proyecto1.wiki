@@ -1,1 +1,5 @@
-Welcome to the Proyecto1 wiki!
+# Base de Datos II - Proyecto 1
+## Integrantes:
+* Jorge Castillo
+* Luis Carbajal
+* José Sanchez
