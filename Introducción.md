@@ -5,7 +5,16 @@ El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data]
 
 <ul>
 <li>ID: Identificador de cada canasta. Es un valor entero. Este campo fue tomado como key en la construcción del registro.</li>
-<li>Apple: Da información sobre la venta de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
+<li>Apple: Da información sobre las ventas de manzanas. Es un valor booleano.</li>
 </ul>
 
 ## World Population by Year
