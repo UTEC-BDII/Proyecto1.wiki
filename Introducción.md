@@ -4,8 +4,14 @@ El objetivo del proyecto es organizar dos data sets usando las técnicas de stat
 El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori).
 
 <ul>
-<li>**Market Basket Analysis Data**</li>
-<li>**World Population by Year**</li>
+<li>a</li>
+</ul>
+
+## Market Basket Analysis Data
+El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori).
+
+<ul>
+<li>a</li>
 </ul>
 
 Los resultados que se espera obtener son los siguientes.
