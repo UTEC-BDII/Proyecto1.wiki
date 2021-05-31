@@ -29,7 +29,7 @@ El segundo dataset con el que se trabajó fue el de [World Population by Year](h
 <ul>
 <li>Year: Año para el que se realiza el análisis. Es un valor entero. Este campo fue tomado como key en la construcción del registro.</li>
 <li>Population: Población mundial. Es un valor entero.</li>
-<li>ChangePerc: Cambio anual en porcentaje. Es un valor entero.</li>
+<li>ChangePerc: Cambio anual en porcentaje. Es un valor decimal.</li>
 <li>NetChange: Cambio total anual. Es un valor entero.</li>
 <li>Density: Densidad en P/Km². Es un valor entero.</li>
 <li>Urban: Población urbana. Es un valor entero.</li>
