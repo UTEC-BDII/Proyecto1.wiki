@@ -10,7 +10,7 @@ Para este proyecto, medimos los resultados experimentales bajo el análisis de d
 
 *Justificar la complejidad de cada operacion en cada tecnica en base a los accesos a memoria secundaria en la implementacion*
 
-En el Static Hash...
+En el Static Hash... *Considerar la lectura de buckets desbordados y en la eliminación la búsqueda del primer bucket no vacío*
 
 En el Sequential File... *Considerar complejidad de la reconstrucción*
 
