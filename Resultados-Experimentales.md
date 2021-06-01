@@ -3,10 +3,10 @@ Para este proyecto, medimos los resultados experimentales bajo el análisis de d
 # Análisis de accesos a memoria secundaria
 | Operación          | Static Hash | Sequential File |
 |--------------------|-------------|-----------------|
-| Inserción          | O(...)      | O(log(n) + k)   |
-| Eliminación        | O(...)      | O(log(n) + k)   |
-| Busqueda Puntual   | O(...)      | O(log(n) + k)   |
-| Busqueda por rango | O(...)      | O(log(n) + k)   |
+| Inserción          | O(1 + k)    | O(log(n) + k)   |
+| Eliminación        | O(m + k)    | O(log(n) + k)   |
+| Busqueda Puntual   | O(1 + k)    | O(log(n) + k)   |
+| Busqueda por rango | O(n)        | O(log(n) + k)   |
 
 *Justificar la complejidad de cada operacion en cada tecnica en base a los accesos a memoria secundaria en la implementacion*
 
