@@ -1,5 +1,5 @@
 ## Resultados Experimentales
-Acá irían comparaciones. Partes:
+Esta parte la dividiremos en los siguientes análisis:
 ## Análisis de accesos a memoria secundaria
 
 ## Análisis de tiempos de ejecución
