@@ -10,7 +10,7 @@ Para este proyecto, medimos los resultados experimentales bajo el análisis de d
 
 *Justificar la complejidad de cada operación en cada técnica en base a los accesos a memoria secundaria en la implementación*
 
-En el Static Hash... *Considerar la lectura de buckets desbordados y en la eliminación la búsqueda del primer bucket no vacío*
+En el Static Hash el big O basado en los accesos a memoria es casi siempre (1 + k). Este k hace referencia a la lectura de posibles buckets desbordados. En la eliminación, considerar el m como el costo de encontrar el primer bucket no vacío, que se usa para el swap que usamos como estrategia de eliminación. En la búsqueda por rango como una estructura hash no mantiene ordenados los registros de ninguna manera se debe recorrer toda la hash table en búsqueda de las llaves de aquellos registros que cumplan con lo solicitado.
 
 En el Sequential File el big O basado en los accesos a memoria secundaria de todas sus operaciones es log(n) sumado con k. Siendo las variables n y k la cantidad de registros validos y auxiliares respectivamente. Además, log(n) es la cantidad de accesos a memoria secundaria para encontrar un registro. Este costo se repite en todas las operaciones pues en cada una debo hacer al menos una búsqueda. Sin embargo, también se deberá buscar en los registros auxiliares pero de forma secuencial pues estos no están del todo ordenados.  *Considerar complejidad de la reconstrucción*
 
