@@ -10,7 +10,7 @@ ejecución en milisegundos.
 - Discusión y análisis de los resultados
 experimentales.
 
-## Dataset
+### Dataset
 ### Basket_analysis
 * **Sequential File:**
 
@@ -21,7 +21,7 @@ experimentales.
 [[imagenes/Static Hash add (basket_analysis).png]]
 [[imagenes/Static Hash search (basket_analysis).png]]
 
-## WorldPopulation
+### WorldPopulation
 * **Sequential File:**
 
 [[imagenes/Sequential File add (WorldPopulation).png]]
