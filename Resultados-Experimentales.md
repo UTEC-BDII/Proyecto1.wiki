@@ -41,7 +41,7 @@ Para realizar el análisis de los tiempos de ejecución de las operaciones de in
 Observamos, a través de las gráficas y los promedios de las ejecuciones, que tanto la inserción como la búsqueda tienden a ser más rápidas en el Static Hash que en el Sequential File. Adicionalmente, en la búsqueda en el Sequential File hay una iteración en la que el tiempo de ejecución es significativamente mayor. Esto se debe a que, según los parámetros pasados por defecto a las funciones de prueba, el auxFactor de los Sequential File usados es de 5 lo que significa que, al llamar a la función de inserción por sexta vez, antes de realizar la operación en sí se va a hacer la reconstrucción del archivo.
 
 ## World Population by Year
-* **Sequential File:**
+### Sequential File:
 
 [[imagenes/Sequential File add (WorldPopulation).png]]
 [[imagenes/Sequential File search (WorldPopulation).png]]
@@ -51,7 +51,7 @@ Observamos, a través de las gráficas y los promedios de las ejecuciones, que t
 | add       | 2,2024 | 1,9964 |  3,003 | 3,0009 |  2,015 | 6,9862 | 2,0035 | 1,9925 | 2,9995 | 2,0089 |   2,8208 |
 | search    | 1,9969 | 3,0025 | 1,9985 |  2,002 | 1,0011 | 2,9991 | 3,0161 | 1,9821 | 2,0018 | 2,0319 |   2,2032 |
 
-* **Static Hash:**
+### Static Hash:
 
 [[imagenes/Static Hash add (WorldPopulation).png]]
 [[imagenes/Static Hash search (WorldPopulation).png]]
