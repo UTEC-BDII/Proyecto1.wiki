@@ -12,7 +12,7 @@ experimentales.
 
 ### Dataset
 ### Basket_analysis
-* **Sequential File:** El grafico nos dice que 
+* **Sequential File:** 
 
 [[imagenes/Sequential File add (basket_analysis).png]]
 [[imagenes/Sequential File search (basket_analysis).png]]
