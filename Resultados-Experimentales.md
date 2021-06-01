@@ -1,17 +1,8 @@
 ## Resultados Experimentales
-Aca irian comparaciones
+Acá irían comparaciones. Partes:
+* Análisis de accesos a memoria secundaria:
 
-- Cuadro y/o gráfico comparativo de
-desempeño de las técnicas de indexación
-de archivos sobre el dominio de datos.
-Tanto para inserción como para
-búsqueda.
-- Considerar dos métricas: total de accesos
-a disco duro (read & write) y tiempo de
-ejecución en milisegundos.
-- Discusión y análisis de los resultados
-experimentales.
-
+* Análisis de tiempos de ejecución:
 ### Dataset
 ### Basket_analysis
 * **Sequential File:** 
