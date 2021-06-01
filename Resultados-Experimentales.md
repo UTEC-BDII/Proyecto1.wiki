@@ -12,8 +12,10 @@ experimentales.
 
 
 [[imagenes/Sequential File add (basket_analysis).png]]
-[[imagenes/Sequential File add (basket_analysis).png]]
-[[imagenes/Sequential File add (basket_analysis).png]]
-[[imagenes/Sequential File add (basket_analysis).png]]
-[[imagenes/Sequential File add (basket_analysis).png]]
-[[imagenes/Sequential File add (basket_analysis).png]]
+[[imagenes/Sequential File add (WorldPopulation).png]]
+[[imagenes/Sequential File search (basket_analysis).png]]
+[[imagenes/Sequential File search (WorldPopulation).png]]
+[[imagenes/Static Hash add (basket_analysis).png]]
+[[imagenes/Static Hash add (WorldPopulation).png]]
+[[imagenes/Static Hash search (basket_analysis).png]]
+[[imagenes/Static Hash search (WorldPopulation).png]]
