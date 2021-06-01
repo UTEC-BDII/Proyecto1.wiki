@@ -1,7 +1,7 @@
 ## Resultados Experimentales
 Esta parte la dividiremos en los siguientes análisis:
 ## Análisis de accesos a memoria secundaria
-| Juego             | Compañia    | Clasificacion | Precio (MXN) |
+| Dataset           | Compañia    | Clasificacion | Precio (MXN) |
 |-------------------|-------------|---------------|--------------|
 | Animal Crossing   | Nintendo    | E             | 1600         |
 | Persona 5         | Atlus       | T             | 1500         |
