@@ -18,7 +18,7 @@ En el Sequential File... *Considerar complejidad de la reconstrucción*
 Para realizar el análisis de los tiempos de ejecución de las operaciones de inserción y búsqueda en ambas técnicas implementadas hicimos uso de las funciones testTimeBasket, para el dataset de Market Basket Analysis Data, y testTimeWorld, para el dataset de World Population by Year. Estas funciones ejecutan ambas operaciones con ambas técnicas por dataset con 10 valores generados aleatoriamente, registran el tiempo de ejecución de cada operación en milisegundos, y almacenan los resultados en archivos csv. De este modo, obtenemos las siguientes gráficas con sus respectivos datos:
 
 ## Market Basket Analysis Data
-* **Sequential File:** 
+### Sequential File:
 
 [[imagenes/Sequential File add (basket_analysis).png]]
 [[imagenes/Sequential File search (basket_analysis).png]]
@@ -28,7 +28,7 @@ Para realizar el análisis de los tiempos de ejecución de las operaciones de in
 | add       | 1,9959 | 4,0000 | 9,9910 | 2,2002 | 6,0128 | 40,9879 |  1,9988 | 2,2006 | 4,2003 | 6,9998 |   8,0587 |
 | search    | 3,0010 | 9,9970 | 4,0232 | 4,9757 | 6,2007 |  1,9992 | 13,0015 | 6,0105 | 5,9900 | 1,9989 |   5,7198 |
 
-* **Static Hash:**
+### Static Hash:
 
 [[imagenes/Static Hash add (basket_analysis).png]]
 [[imagenes/Static Hash search (basket_analysis).png]]
