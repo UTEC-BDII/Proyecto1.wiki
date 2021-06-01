@@ -12,3 +12,8 @@ experimentales.
 
 
 [[imagenes/Sequential File add (basket_analysis).png]]
+[[imagenes/Sequential File add (basket_analysis).png]]
+[[imagenes/Sequential File add (basket_analysis).png]]
+[[imagenes/Sequential File add (basket_analysis).png]]
+[[imagenes/Sequential File add (basket_analysis).png]]
+[[imagenes/Sequential File add (basket_analysis).png]]
