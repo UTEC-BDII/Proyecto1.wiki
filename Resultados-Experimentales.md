@@ -5,14 +5,14 @@ Para este proyecto, medimos los resultados experimentales bajo el análisis de d
 |--------------------|-------------|-----------------|
 | Inserción          | O(1 + k)    | O(log(n) + k)   |
 | Eliminación        | O(m + k)    | O(log(n) + k)   |
-| Busqueda Puntual   | O(1 + k)    | O(log(n) + k)   |
-| Busqueda por rango | O(n)        | O(log(n) + k)   |
+| Búsqueda Puntual   | O(1 + k)    | O(log(n) + k)   |
+| Búsqueda por rango | O(n)        | O(log(n) + k)   |
 
-*Justificar la complejidad de cada operacion en cada tecnica en base a los accesos a memoria secundaria en la implementacion*
+*Justificar la complejidad de cada operación en cada técnica en base a los accesos a memoria secundaria en la implementación*
 
 En el Static Hash... *Considerar la lectura de buckets desbordados y en la eliminación la búsqueda del primer bucket no vacío*
 
-En el Sequential File... *Considerar complejidad de la reconstrucción*
+En el Sequential File el big O basado en los accesos a memoria secundaria de todas sus operaciones es log(n) sumado con k. Siendo las variables n y k la cantidad de registros validos y auxiliares respectivamente. Además, log(n) es la cantidad de accesos a memoria secundaria para encontrar un registro. Este costo se repite en todas las operaciones pues en cada una debo hacer al menos una búsqueda. Sin embargo, también se deberá buscar en los registros auxiliares pero de forma secuencial pues estos no están del todo ordenados.  *Considerar complejidad de la reconstrucción*
 
 # Análisis de tiempos de ejecución
 Para realizar el análisis de los tiempos de ejecución de las operaciones de inserción y búsqueda en ambas técnicas implementadas hicimos uso de las funciones testTimeBasket, para el dataset de Market Basket Analysis Data, y testTimeWorld, para el dataset de World Population by Year. Estas funciones ejecutan ambas operaciones con ambas técnicas por dataset con 10 valores generados aleatoriamente, registran el tiempo de ejecución de cada operación en milisegundos, y almacenan los resultados en archivos csv. De este modo, obtenemos las siguientes gráficas con sus respectivos datos:
