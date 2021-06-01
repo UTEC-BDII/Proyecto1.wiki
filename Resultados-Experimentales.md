@@ -1,4 +1,6 @@
 ## Resultados Experimentales
+Aca irian comparaciones
+
 - Cuadro y/o gráfico comparativo de
 desempeño de las técnicas de indexación
 de archivos sobre el dominio de datos.
