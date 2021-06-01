@@ -9,3 +9,4 @@ a disco duro (read & write) y tiempo de
 ejecución en milisegundos.
 - Discusión y análisis de los resultados
 experimentales.
+<img src="https://raw.githubusercontent.com/josemiguel-AAA/UTEC-BDII/master/imagenes/search_basket_hash.png?sanitize=true&raw=true" />
