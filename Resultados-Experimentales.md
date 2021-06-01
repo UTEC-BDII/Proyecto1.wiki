@@ -1,8 +1,8 @@
 ## Resultados Experimentales
 Acá irían comparaciones. Partes:
-* **Análisis de accesos a memoria secundaria:**
+## Análisis de accesos a memoria secundaria
 
-* **Análisis de tiempos de ejecución:**
+## Análisis de tiempos de ejecución
 ### Dataset
 ### Basket_analysis
 * **Sequential File:** 
