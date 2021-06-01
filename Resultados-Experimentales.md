@@ -65,6 +65,6 @@ Se puede observar que el comportamiento del Sequential File y el Static Hash en 
 
 # Conclusiones
 
-*Agregar comparacion entre los resultados obtenidos en los dos tipos de análisis*
+*Agregar comparación entre los resultados obtenidos en los dos tipos de análisis*
 
-Como podemos observar, hemos podido alcanzar los resultados esperados. El Sequential File y el Static Hash realizan los funcionamientos esperados en tiempos convenientes. Asimismo, funcionan de la misma manera para dos datasets con distintas cantidades de campos. 
+Como podemos observar, hemos podido alcanzar los resultados esperados. El Sequential File y el Static Hash realizan los funcionamientos esperados en tiempos convenientes. Asimismo, funcionan de la misma manera para dos datasets con distintas cantidades de campos. También, hemos podido analizar su funcionamiento respecto a las entradas a memoria secundaria y a su tiempo de ejecución. En el análisis de tiempos podemos comprobar lo explicado en el análisis de accesos. Pues, en el análisis de accesos mencionamos que 
