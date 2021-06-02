@@ -1,9 +1,9 @@
 El objetivo del proyecto es organizar dos data sets usando las técnicas de Static Hash y Sequential File, así como entender y aplicar los algoritmos de almacenamiento de archivos físicos en estas. Para ello, vamos a hacer uso de dos datasets para cada técnica de organización. 
 
-## Datasets usados
+# Datasets usados
 Los datasets usados fueron recuperados de la página [Kaggle](https://www.kaggle.com/datasets). El único criterio tomado en cuenta para la selección de estos datasets fue que los registros pudieran ser representados como registros de longitud fija ya que al implementar la técnica del Sequential File se deben hacer búsquedas binarias, las cuales no son posibles en regsitros de longitud variable. Asimismo, y por el mismo motivo, se tuvo que reordenar el segundo dataset de forma inversa pues las keys de los registros de los datos iniciales estaban ordenadas de forma descendiente y las búsquedas binarias solo funcionan con conjuntos de datos ordenados de forma ascendente.
 
-### Market Basket Analysis Data
+## Market Basket Analysis Data
 El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data](https://www.kaggle.com/ahmtcnbs/datasets-for-appiori). Contiene información sobre la adquisición y venta de ciertos productos a través de su presencia en las canastas de mercado registradas en un archivo csv. Fue subido para análisis de reglas de asociación y cuenta con 999 registros, cada uno con 17 campos (columnas) que representan lo siguiente:
 
 
@@ -25,7 +25,7 @@ El primer dataset con el que se trabajó fue el de [Market Basket Analysis Data]
 * **Yogurt:** Da información sobre las ventas de yogur. Es un valor booleano.
 * **Chocolate:** Da información sobre las ventas de chocolate. Es un valor booleano.
 
-### World Population by Year
+## World Population by Year
 El segundo dataset con el que se trabajó fue el de [World Population by Year](https://www.kaggle.com/sansuthi/world-population-by-year). Contiene información sobre la población mundial, y algunas otras métricas, en un año específico recuperadas de la página [Worldmeter](https://www.worldometers.info/) y registradas en un archivo csv. Trabaja con los años desde 1951 hasta 2020 y cuenta con 70 registros, cada uno con 7 campos (columnas) que representan lo siguiente:
 
 * **Year:** Año para el que se realiza el análisis. Es un valor entero. Este campo fue tomado como key en la construcción del registro.
@@ -36,5 +36,5 @@ El segundo dataset con el que se trabajó fue el de [World Population by Year](h
 * **Urban:** Población urbana. Es un valor entero.
 * **UrbanPerc:** Población urbana en porcentaje. Es un valor entero.
 
-## Resultados esperados
+# Resultados esperados
 Al finalizar el análisis, se espera obtener un programa que permita al usuario acceder a estos dos datasets con cualquiera de las dos técnicas de organización de archivos y realizar sobre estos cualquiera de las operaciones básicas implementadas, las cuales son inserción, eliminación, búsqueda y búsqueda por rango.
