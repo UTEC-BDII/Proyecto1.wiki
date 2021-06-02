@@ -1,2 +1,2 @@
-Se puede observar la funcionalidad del aplicativo a través del siguiente video:
+Para ejecutar el programa, seguir las instrucciones presentes en el archivo README. Considerar que, al hacer todas las operaciones sobre archivos binarios creados al momento de ejecutar el programa, cada vez que se ejecuta se trabaja con el conjunto de datos original. También se puede observar la funcionalidad del aplicativo a través del siguiente video:
 * [Proyecto 1 BD2 - Implementación de Static Hash y Sequential File](https://www.youtube.com/watch?v=zXaimw7M5WA)
