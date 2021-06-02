@@ -36,7 +36,7 @@ Para realizar el análisis de los tiempos de ejecución de las operaciones de in
 | add       | 7,9996 | 7,0055 | 2,9953 | 1,9988 | 0,9987 | 10,0004 | 5,9996 | 0,9998 | 4,2001 | 4,1961 |   4,6394 |
 | search    | 1,9999 |  0,999 | 6,0005 | 2,0012 | 1,9994 |  3,0072 | 0,9939 | 0,9996 | 0,9982 |      0 |   1,8999 |
 
-Observamos, a través de las gráficas y los promedios de las ejecuciones, que tanto la inserción como la búsqueda tienden a ser más rápidas en el Static Hash que en el Sequential File. Adicionalmente, en la búsqueda en el Sequential File hay una iteración en la que el tiempo de ejecución es significativamente mayor. Esto se debe a que, según los parámetros pasados por defecto a las funciones de prueba, el auxFactor de los Sequential File usados es de 5 lo que significa que, al llamar a la función de inserción por sexta vez, antes de realizar la operación en sí se va a hacer la reconstrucción del archivo.
+Observamos, a través de las gráficas y los tiempos de ejecución promedio de las pruebas, que tanto la inserción como la búsqueda tienden a ser más rápidas en el Static Hash que en el Sequential File. Adicionalmente, en la búsqueda en el Sequential File hay una iteración en la que el tiempo de ejecución es significativamente mayor. Esto se debe a que, según los parámetros pasados por defecto a las funciones de prueba, el auxFactor de los Sequential File usados es de 5 lo que significa que, al llamar a la función de inserción por sexta vez, antes de realizar la operación en sí se va a hacer la reconstrucción del archivo.
 
 ## World Population by Year
 ### Sequential File:
